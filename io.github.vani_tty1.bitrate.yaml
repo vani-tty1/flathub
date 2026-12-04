@@ -1,8 +1,8 @@
-id: io.github.vani_tty1.velocity
+id: io.github.vani_tty1.bitrate
 runtime: org.gnome.Platform
 runtime-version: '51'
 sdk: org.gnome.Sdk
-command: velocity
+command: bitrate
 finish-args:
   - --share=network
   - --share=ipc
@@ -10,10 +10,10 @@ finish-args:
   - --device=dri
   - --socket=wayland
 modules:
-  - name: velocity
+  - name: bitrate
     buildsystem: meson
     sources:
       - type: git
-        url: https://github.com/vani-tty1/velocity.git
-        tag: v0.4.0
-        commit: 938a7c290d274f91ddc10d3006232e77e3e71996
+        url: https://github.com/vani-tty1/bitrate.git
+        tag: v0.6.0
+        commit: 6a3fdd2f1de9a5375ff994cef8567db2d687ac0b
